@@ -159,7 +159,7 @@ const CHAT_QA = [
   { keys:["hi","hello","hey"], reply:"Hi! I'm Slurpy 🥤 Healthy drinks help or 18-Month Traineeship info?" },
   { keys:["thank"], reply:"Sip you later! 🥤❤️" },
 ];
-const CHAT_FALLBACK = "🤔 Hmm, that's beyond my drink-brain for now — still learning! You can still send a message at <a href=\"https://wa.me/6582683372\" target=\"_blank\" rel=\"noopener\">WhatsApp +65 82683372</a> and we'll reply to you as soon as possible 💬";
+const CHAT_FALLBACK = "🤔 Hmm, that's beyond my drink-brain for now — still learning! You can still send a message at <a href=\"https://wa.me/6587747974\" target=\"_blank\" rel=\"noopener\">WhatsApp +65 8774 7974</a> and we'll reply to you as soon as possible 💬";
 function botReply(text){
   const t = text.toLowerCase();
   for (const item of CHAT_QA) {
